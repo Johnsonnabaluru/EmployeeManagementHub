@@ -23,7 +23,7 @@ No installation or build step required.
 3. You can test the app using the demo credentials: `admin@empower.com` / `admin123`
 
 ## Live Demo
-[Add your deployed link here]
+https://empower-hazel.vercel.app/
 
 ---
 Empower © 2026 · Professional Employee Management Hub
